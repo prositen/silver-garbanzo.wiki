@@ -48,8 +48,8 @@ This will add 5G to /dev/vg0/shelf for a total of 15G
 
 After we have added 5G to shelf we also have to resize the filesystem:
 
-    resize2fs /dev/vg0/shelf 
-
+    ext4: resize2fs /dev/vg0/shelf 
+    btrf: btrfs filesystem resize max /shelf (For btrf you supply the mountpoint and not the lv-device)
 
 ## Decrease size of lv
 
