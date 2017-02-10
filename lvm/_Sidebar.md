@@ -1,1 +1,1 @@
-* [fstab gotcha's](fstab-gotcha's.md)
+* [fstab gotcha's](fstab-gotcha's)
