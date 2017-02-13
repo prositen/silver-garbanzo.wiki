@@ -2,5 +2,5 @@
 * [Docker](Docker)
 * [Metrics](Metrics)
 * [Unifi-Wifi-network](Unifi-Wifi-network)
-* [bash/Index](bash/bash_Index)
-* [lvm/Index](lvm/lvm_Index)
+* [bash/Index](bash_Index)
+* [lvm/Index](lvm_Index)
